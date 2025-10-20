@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Guild GearScore Roster
+## Notes: Shows a list of guild members and their GearScore.
+## Author: Micael
+## Version: 1.0
+## SavedVariables: GGSR_DB
+## OptionalDeps: GearScore, GearScoreLite
+GuildGearScoreRoster.lua
